@@ -5,6 +5,10 @@ Les élèves n'ont pas besoin d'avoir un compte Wims et les résultats obtenus s
 
 ![image](https://user-images.githubusercontent.com/53106394/185902018-49f9a38a-6e9e-480a-9736-d563f76778ea.png)
 
+## Trouver un serveur Wims compatible
+
+Wims-Moodle ne fonctionne qu'avec les serveurs wims ayant effectuée une petite modification du code source. Vous devez donc d'abord trouver un serveur wims compatible à l'aide de la [liste des serveurs wims compatibles](https://github.com/DegrangeM/wims-moodle/wiki/Liste-des-serveurs-compatibles).
+
 ## Génération du fichier GIFT
 
 Rendez-vous sur https://degrangem.github.io/wims-moodle/ et remplissez les champs nécéssaires pour obtenir le fichier GIFT.
