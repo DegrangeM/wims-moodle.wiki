@@ -1,1 +1,1 @@
-Welcome to the wims-moodle wiki!
+Utilisez le menu de droite pour accéder aux différentes pages d'aide.
